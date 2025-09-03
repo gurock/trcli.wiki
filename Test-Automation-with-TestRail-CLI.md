@@ -35,5 +35,14 @@ TestRail works hand-in-hand with a wide range of test frameworks. These guides s
 ## CI/CD Tools Integration
 Bring TestRail into your delivery pipeline. From Jenkins to GitHub Actions and beyond, these articles explain how to publish results automatically with every build.
 
+* [Integrating with Jenkins (freestyle)](https://support.testrail.com/hc/en-us/articles/8045541772820-Integrating-with-Jenkins-freestyle)
+* [Integrating with Jenkins (pipeline)](https://support.testrail.com/hc/en-us/articles/13774852916628-Integrating-with-Jenkins-pipeline)
+* [Integrating with GitHub Actions](https://support.testrail.com/hc/en-us/articles/7529728971924-Integrating-with-GitHub-Actions)
+* [Integrating with GitLab CI/CD](https://support.testrail.com/hc/en-us/articles/13705299902100-Integrating-with-GitLab-CI-CD)
+* [Integrating with Azure Pipelines](https://support.testrail.com/hc/en-us/articles/17473107292052-Integrating-with-Azure-Pipelines)
+* [Integrating with CircleCI](https://support.testrail.com/hc/en-us/articles/14189545201812-Integrating-with-CircleCI)
+* [Integrating with Bitbucket](https://support.testrail.com/hc/en-us/articles/15382499584148-Integrating-with-Bitbucket)
+* [Integrating with Travis CI](https://support.testrail.com/hc/en-us/articles/14647790704404-Integrating-with-Travis-CI)
+
 ## UI Scripts for Test Automation
 Go beyond the basics with UI scripts. Add custom buttons, triggers, or other UI tweaks in TestRail that link directly into your automation process.
