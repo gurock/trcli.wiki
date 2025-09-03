@@ -45,4 +45,4 @@ Bring TestRail into your delivery pipeline. From Jenkins to GitHub Actions and b
 * [Integrating with Travis CI](https://support.testrail.com/hc/en-us/articles/14647790704404-Integrating-with-Travis-CI)
 
 ## UI Scripts for Test Automation
-Go beyond the basics with UI scripts. Add custom buttons, triggers, or other UI tweaks in TestRail that link directly into your automation process.
+UI scripts let you extend TestRail’s interface with custom JavaScript, HTML, or CSS. They’re a powerful way to add buttons, automate repetitive actions, or connect TestRail to other tools in your workflow. For example, you can create quick links that trigger automated runs, highlight important fields, or pull in data from external systems. Learn how to set up and manage these scripts in the [UI scripts for test automation guide](https://support.testrail.com/hc/en-us/articles/7343833959060-UI-scripts-for-test-automation).
